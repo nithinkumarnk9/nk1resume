@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>LOGIN</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                bacxkground: #f4f6f8;
+                margin: 0;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .login-box {
+                width: 350px;
+                margin: 300px;
+                background: #fff;
+                padding: 50px;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            }
+            input {
+                width: 100%;
+                padding: 10px;
+                margin: 8px 0;
+            }
+            button {
+                width: 100;
+                padding: 10px;
+                background: #3498db;
+                color: #fff;
+                border: none;
+                cursor: pointer;
+            }
+            error {
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="login-box">
+            <h2>Login</h2>
+            <form method="post">
+                <input type="text" name="username" placeholder="Username" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <p class="error">{{ error}}</p>
+    </body>
+</html>
